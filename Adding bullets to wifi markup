@@ -1,0 +1,10 @@
+# Adding bullets using markup style in Python
+
+wifi_list = ["WiFi Name: Home_Network",
+             "Password: ********",
+             "Status: Connected"]
+
+print("WiFi Details:\n")
+
+for item in wifi_list:
+    print("* " + item)
